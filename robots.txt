@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://system-design-at-glance.pages.dev/sitemap.xml
